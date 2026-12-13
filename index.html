@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D Workshop – Multi Brand Car Workshop in Bhopal | Service, Garware PPF &amp; Restoration</title>
+<meta name="description" content="4.8★ Rated Multi-Brand Car Workshop in Bhopal (Salaiya/Gulmohar &amp; Shahpura/Kolar Road). German car diagnostics, Garware PPF, denting-painting &amp; cashless insurance.">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07080A;
+  --card:#111318;
+  --card2:#161920;
+  --gold:#F5C518;
+  --gold2:#D4AF37;
+  --wa:#16A34A;
+  --txt:#F3F4F6;
+  --mut:#9CA3AF;
+  --bdr:rgba(245,197,24,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;line-height:1.05;letter-spacing:.01em;text-transform:uppercase;color:#fff}
+h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;line-height:1.2;letter-spacing:-.01em;color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}
+.alt{background:#0B0D11}
+.tag{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:.73rem;letter-spacing:.08em;color:var(--gold);text-transform:uppercase;margin-bottom:10px;display:block}
+h2{font-size:clamp(2rem,4.2vw,3rem);margin-bottom:12px}
+.lead{color:var(--mut);max-width:620px;margin-bottom:38px;font-size:.98rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:10px;font:600 .94rem 'Plus Jakarta Sans',sans-serif;border:0;cursor:pointer;transition:transform .18s,box-shadow .22s}
+.btn:hover{transform:translateY(-2px)}
+.b-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#07080A}
+.b-gold:hover{box-shadow:0 8px 24px rgba(245,197,24,.32)}
+.b-wa{background:var(--wa);color:#fff}
+.b-wa:hover{box-shadow:0 8px 24px rgba(22,163,74,.35)}
+.b-line{border:1px solid rgba(255,255,255,.22);color:#fff;background:rgba(255,255,255,.03)}
+
+/* Top Strip & Header */
+.strip{background:#030405;color:var(--mut);font-size:.77rem;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.strip .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.strip a{color:var(--gold);font-weight:600}
+header{position:sticky;top:0;z-index:50;background:rgba(7,8,10,.84);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--bdr)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{height:46px;width:46px;object-fit:contain;border-radius:8px;background:#111318;padding:3px;border:1px solid var(--bdr)}
+.brand b{font:800 1.25rem 'Barlow Condensed',sans-serif;letter-spacing:.04em;display:block;color:#fff}
+.brand small{font:600 .66rem 'JetBrains Mono',monospace;color:var(--gold);text-transform:uppercase;letter-spacing:.08em;display:block}
+.links{display:flex;gap:22px;color:#D1D5DB;font-size:.88rem;font-weight:500}
+.links a:hover{color:var(--gold)}
+.acts{display:flex;gap:9px;align-items:center}
+.acts .btn{padding:9px 15px;font-size:.84rem}
+.burger{display:none;background:var(--card);border:1px solid var(--bdr);color:#fff;border-radius:8px;width:42px;height:42px;font-size:1.25rem;cursor:pointer}
+
+/* Hero */
+.hero{background:radial-gradient(850px 460px at 85% 5%,rgba(245,197,24,.13),transparent 62%),var(--bg);padding:64px 0 84px}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4.1rem);margin-bottom:16px}
+.hero h1 span{color:var(--gold)}
+.hero p{color:var(--mut);max-width:530px;margin-bottom:26px;font-size:1rem}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:500px}
+.badges div{font-size:.83rem;color:#E5E7EB;padding:10px 13px;border:1px solid rgba(255,255,255,.08);border-radius:10px;background:var(--card)}
+.badges b{color:var(--gold)}
+.frame{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(245,197,24,.4);box-shadow:0 28px 64px rgba(0,0,0,.75);background:var(--card)}
+.frame img{width:100%;aspect-ratio:4/3;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.07)}}
+.frame::after{content:"";position:absolute;top:0;bottom:0;width:30%;left:-40%;background:linear-gradient(100deg,transparent,rgba(245,197,24,.2),transparent);animation:sweep 6s ease-in-out infinite;pointer-events:none}
+@keyframes sweep{0%,55%{left:-40%}100%{left:130%}}
+.fcap{position:absolute;left:14px;bottom:14px;background:rgba(7,8,10,.82);backdrop-filter:blur(8px);border:1px solid var(--bdr);color:var(--gold);padding:7px 13px;border-radius:99px;font-size:.76rem;font-weight:600}
+
+/* Services Grid - Compact Crisp Icons */
+.grid8{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border-radius:16px;padding:22px;border:1px solid rgba(255,255,255,.07);display:flex;flex-direction:column;transition:transform .22s,border-color .22s,box-shadow .22s}
+.card:hover{transform:translateY(-4px);border-color:rgba(245,197,24,.55);box-shadow:0 16px 36px rgba(0,0,0,.5)}
+.ico-box{width:64px;height:64px;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid rgba(245,197,24,.22);margin-bottom:14px;flex-shrink:0}
+.ico-box img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:1.02rem;margin-bottom:7px;color:#fff}
+.card p{font-size:.86rem;color:var(--mut);flex:1;margin-bottom:14px}
+.card a{color:var(--wa);font-weight:600;font-size:.85rem;display:inline-flex;align-items:center;gap:4px}
+.card a:hover{color:#22c55e}
+
+/* Estimator */
+.est{display:grid;grid-template-columns:1fr 1.1fr;gap:24px}
+.panel{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:26px}
+.panel h3{font-size:1.02rem;margin-bottom:12px;color:#fff}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.opt{padding:11px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:var(--bg);color:#D1D5DB;font:500 .86rem 'Plus Jakarta Sans',sans-serif;cursor:pointer;text-align:left;transition:.18s}
+.opt[aria-pressed=true]{border-color:var(--gold);background:rgba(245,197,24,.12);color:#fff;font-weight:600}
+.price{font:800 2.7rem 'Barlow Condensed',sans-serif;letter-spacing:.02em;color:var(--gold);margin:4px 0}
+.panel ul{list-style:none;margin:14px 0 20px}
+.panel li{padding:7px 0 7px 24px;position:relative;color:#D1D5DB;font-size:.9rem;border-bottom:1px solid rgba(255,255,255,.06)}
+.panel li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.note{font-size:.75rem;color:var(--mut);margin-bottom:14px}
+
+/* About & 3D Engine Video / Photo */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.media-box{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--bdr);background:#07080A;box-shadow:0 24px 54px rgba(0,0,0,.65)}
+.media-box video,.media-box img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.chip{position:absolute;left:14px;bottom:14px;background:rgba(7,8,10,.86);color:var(--gold);padding:7px 14px;border-radius:99px;font-size:.76rem;font-weight:600;border:1px solid var(--bdr)}
+.pill4{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.pill4 div{background:var(--card);border:1px solid rgba(255,255,255,.07);border-left:3px solid var(--gold);padding:14px;border-radius:10px;font-size:.86rem;color:var(--mut)}
+.pill4 b{display:block;font-family:'Plus Jakarta Sans';color:#fff;margin-bottom:3px;font-size:.94rem}
+
+/* Garware PPF & Lift Bay */
+.show{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.sc{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden}
+.sc img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 55%}
+.sc .in{padding:24px}
+.sc h3{color:#fff;font-size:1.22rem;margin-bottom:8px}
+.sc p{color:var(--mut);font-size:.9rem}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.tiers div{border:1px solid var(--bdr);background:var(--bg);border-radius:10px;padding:11px;text-align:center;font-size:.78rem;color:#D1D5DB}
+.tiers b{display:block;color:var(--gold);font:800 1.35rem 'Barlow Condensed',sans-serif;letter-spacing:.03em}
+
+/* Before/After Slider & Insurance */
+.cmp{position:relative;max-width:860px;margin:0 auto;border-radius:18px;overflow:hidden;aspect-ratio:3/2;user-select:none;touch-action:pan-y;cursor:ew-resize;border:1px solid var(--bdr);box-shadow:0 24px 60px rgba(0,0,0,.65)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .top{clip-path:inset(0 50% 0 0)}
+.hd{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--gold);transform:translateX(-50%)}
+.hd::after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--gold);color:#07080A;display:grid;place-items:center;font-weight:800;box-shadow:0 4px 16px rgba(0,0,0,.6)}
+.lb{position:absolute;top:12px;padding:5px 12px;border-radius:20px;background:rgba(7,8,10,.82);border:1px solid var(--bdr);color:var(--gold);font:600 .7rem 'JetBrains Mono';z-index:2}
+.tg{display:flex;justify-content:center;gap:10px;margin:16px 0}
+.tg button{padding:9px 22px;border-radius:99px;border:1px solid var(--bdr);background:var(--card);color:#fff;font:600 .84rem 'Plus Jakarta Sans';cursor:pointer}
+.tg button[aria-pressed=true]{background:var(--gold);color:#07080A;border-color:var(--gold)}
+.ins-t{text-align:center;margin-top:42px;font-family:'Plus Jakarta Sans';font-weight:800;font-size:1.15rem;color:#fff}
+.ins{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.ins span{padding:9px 18px;border:1px solid rgba(255,255,255,.12);border-radius:99px;font-weight:600;font-size:.84rem;background:var(--card);color:#E5E7EB}
+
+/* Process, Brands & Authentic Bhopal Reviews */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:42px}
+.step{background:var(--card);border-radius:14px;padding:22px;border:1px solid rgba(255,255,255,.07);border-top:3px solid var(--gold)}
+.step i{font:600 .76rem 'JetBrains Mono';color:var(--gold);font-style:normal;text-transform:uppercase}
+.step h3{font-size:1rem;margin:6px 0;color:#fff}
+.step p{font-size:.85rem;color:var(--mut)}
+.brands{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:42px}
+.brands span{padding:8px 16px;background:var(--card);border:1px solid var(--bdr);color:var(--gold);border-radius:99px;font-weight:600;font-size:.82rem}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:22px;font-size:.89rem;color:#D1D5DB}
+.rev .s{color:var(--gold);letter-spacing:2px;margin-bottom:8px;font-size:.95rem}
+.rev b{display:block;margin-top:12px;font-size:.82rem;color:#fff}
+.rev small{color:var(--mut);font-size:.76rem}
+
+/* Booking & Footer */
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:860px;background:var(--card);padding:28px;border-radius:18px;border:1px solid var(--bdr)}
+label{font-size:.8rem;font-weight:600;color:#D1D5DB;display:block;margin-bottom:5px}
+input,select{width:100%;padding:12px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.14);background:var(--bg);color:#fff;font:400 .94rem 'Plus Jakarta Sans'}
+input:focus,select:focus{border-color:var(--gold);outline:0}
+form .full{grid-column:1/-1}
+footer{background:#030405;color:var(--mut);padding:52px 0 92px;font-size:.86rem;border-top:1px solid rgba(255,255,255,.06)}
+.fg{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
+footer h4{color:var(--gold);font-family:'Plus Jakarta Sans';margin-bottom:10px}
+footer img{height:54px;margin-bottom:12px;border-radius:8px;background:#111318;padding:3px;border:1px solid var(--bdr)}
+footer a:hover{color:var(--gold)}
+.copy{border-top:1px solid rgba(255,255,255,.07);margin-top:28px;padding-top:18px;font-size:.76rem}
+.fab{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;z-index:60;box-shadow:0 8px 24px rgba(22,163,74,.5)}
+.fab svg{width:28px;height:28px;fill:#fff}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:980px){
+  .links,.acts .b-wa{display:none}
+  .burger{display:block}
+  .links.open{display:flex;flex-direction:column;position:absolute;top:70px;left:0;right:0;background:var(--card);padding:20px;gap:16px;border-bottom:1px solid var(--bdr)}
+  .hgrid,.est,.two,.show{grid-template-columns:1fr}
+  .grid8{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .revs,.fg{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  section{padding:58px 0}
+  .grid8,.steps,form,.pill4{grid-template-columns:1fr}
+  .strip .wrap>span:last-child{display:none}
+  .acts .b-gold{display:none}
+  .tiers{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+  <span>📍 Salaiya (Gulmohar) &amp; Shahpura (Kolar Rd), Bhopal</span>
+  <span>Open Daily: 10:00 AM – 8:00 PM</span>
+  <a href="tel:+917974026507">📞 +91 79740 26507</a>
+</div></div>
+
+<header><div class="wrap nav">
+  <a href="#top" class="brand">
+    <img src="logo.jpg" alt="D Workshop Logo">
+    <span><b>D WORKSHOP</b><small>Multi-Brand Car Care</small></span>
+  </a>
+  <nav class="links" id="links">
+    <a href="#services">Services</a>
+    <a href="#estimator">Estimator</a>
+    <a href="#about">Diagnostics</a>
+    <a href="#ppf">Garware PPF</a>
+    <a href="#restoration">Restoration</a>
+    <a href="#branches">Branches</a>
+  </nav>
+  <div class="acts">
+    <a class="btn b-wa" href="https://wa.me/917974026507" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn b-gold" href="#book">Book Service</a>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hgrid">
+  <div class="rv in">
+    <span class="tag">4.8★ Google Rated • 200+ Verified Bhopal Reviews</span>
+    <h1>Precision Diagnostics, <span>Garware PPF</span> &amp; Complete Car Care in Bhopal.</h1>
+    <p>From German luxury cars (BMW, Mercedes, Audi) to everyday hatchbacks and SUVs—trusted mechanical repairs, cashless insurance claims, and authorized Garware Paint Protection Film across Gulmohar &amp; Kolar Road.</p>
+    <div class="ctas">
+      <a class="btn b-wa" href="https://wa.me/917974026507?text=Hello%20D%20Workshop%2C%20I%20want%20to%20book%20a%20car%20service%20in%20Bhopal." target="_blank" rel="noopener">Book on WhatsApp</a>
+      <a class="btn b-line" href="tel:+917974026507">Call +91 79740 26507</a>
+    </div>
+    <div class="badges">
+      <div><b>4.8★</b> Google rating</div>
+      <div><b>2</b> Bhopal branches</div>
+      <div><b>BMW / Audi</b> OBD ready</div>
+      <div><b>Cashless</b> insurance claims</div>
+    </div>
+  </div>
+  <div class="frame rv in">
+    <img src="front.jpg" alt="D Workshop luxury service bays in Bhopal">
+    <div class="fcap">Salaiya / Gulmohar &amp; Kolar Road, Bhopal</div>
+  </div>
+</div></section>
+
+<section class="alt" id="services"><div class="wrap">
+  <span class="tag rv">What We Do</span>
+  <h2 class="rv">Eight specialized services under one roof.</h2>
+  <p class="lead rv">Tap any service card to start a direct WhatsApp enquiry with your chosen service pre-filled.</p>
+  <div class="grid8" id="g8"></div>
+</div></section>
+
+<section id="estimator"><div class="wrap">
+  <span class="tag rv">Instant Service Estimator</span>
+  <h2 class="rv">Check your starting estimate in 10 seconds.</h2>
+  <p class="lead rv">Select your car segment and service package to view what is included and lock your quote on WhatsApp.</p>
+  <div class="est rv">
+    <div class="panel">
+      <h3>1. Select Car Segment</h3>
+      <div class="opts" id="seg"></div>
+      <h3>2. Select Service Package</h3>
+      <div class="opts" id="svc" style="margin-bottom:0"></div>
+    </div>
+    <div class="panel">
+      <h3 id="rt">Your Estimate</h3>
+      <div class="price" id="rp"></div>
+      <p class="note">Starting guidance only. Exact quote is shared after physical/OBD inspection.</p>
+      <ul id="rl"></ul>
+      <a class="btn b-wa" id="rw" href="#" target="_blank" rel="noopener">Lock This Estimate on WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt" id="about"><div class="wrap two">
+  <div class="media-box rv">
+    <video autoplay muted loop playsinline poster="bmw.jpg">
+      <source src="engine-360.mp4" type="video/mp4">
+      <img src="bmw.jpg" alt="Authorized Multi-Brand and Advanced Car Diagnostics">
+    </video>
+    <span class="chip">Authorized Multi-Brand &amp; Advanced Car Diagnostics</span>
+  </div>
+  <div class="rv">
+    <span class="tag">About D Workshop</span>
+    <h2>Dealership-grade diagnostics without the wait.</h2>
+    <p style="color:var(--mut)">Whether you drive a BMW X1, Skoda Kodiaq, Mahindra XUV700, or a Maruti Swift, every vehicle goes through computerized OBD scanning and a lift inspection before any part is replaced.</p>
+    <div class="pill4">
+      <div><b>OBD Scanning</b>Pinpoint fault-code diagnosis for German &amp; Indian cars.</div>
+      <div><b>Genuine OEM Spares</b>100% transparent itemized billing before work starts.</div>
+      <div><b>Live WhatsApp Updates</b>Photos &amp; videos of parts before approval.</div>
+      <div><b>2 Bhopal Branches</b>Conveniently located in Gulmohar &amp; Kolar Road.</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="ppf"><div class="wrap">
+  <span class="tag rv">Garware PPF &amp; Hydraulic Bay</span>
+  <h2 class="rv">Protect the paint. Deep-clean the underbody.</h2>
+  <p class="lead rv">Authorized Garware Paint Protection Film installation and heavy-duty hydraulic lift washing in Bhopal.</p>
+  <div class="show rv">
+    <div class="sc">
+      <img src="xuv.jpg" alt="Black Mahindra XUV700 with PLUS Garware Paint Protection Film" loading="lazy">
+      <div class="in">
+        <h3>Authorized PLUS Garware PPF Studio</h3>
+        <p>Self-healing, hydrophobic TPU film that shields your SUV or luxury sedan from stone chips, swirl marks, and harsh sun.</p>
+        <div class="tiers">
+          <div><b>5-Yr</b>High Gloss</div>
+          <div><b>8-Yr</b>Self-Healing</div>
+          <div><b>Matte</b>Stealth Finish</div>
+        </div>
+        <a class="btn b-gold" style="margin-top:18px" href="https://wa.me/917974026507?text=Hello%20D%20Workshop%2C%20I%20want%20Garware%20PPF%20pricing%20for%20my%20car." target="_blank" rel="noopener">Get Garware PPF Quote</a>
+      </div>
+    </div>
+    <div class="sc">
+      <img src="fortuner.jpg" alt="White Toyota Fortuner on hydraulic wash lift" loading="lazy">
+      <div class="in">
+        <h3>Hydraulic Lift Underbody &amp; Foam Wash</h3>
+        <p>Your vehicle is lifted cleanly to flush out mud, rust-causing grime, and debris from the chassis, wheel arches, and suspension.</p>
+        <a class="btn b-gold" style="margin-top:18px" href="https://wa.me/917974026507?text=Hello%20D%20Workshop%2C%20I%20want%20to%20book%20a%20hydraulic%20lift%20wash." target="_blank" rel="noopener">Book Lift Wash Slot</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt" id="restoration"><div class="wrap" style="text-align:center">
+  <span class="tag rv">Accidental Restoration</span>
+  <h2 class="rv">From accidental damage to factory finish.</h2>
+  <p class="lead rv" style="margin-inline:auto">Drag the slider or tap Before / After to inspect this Maruti Baleno restored at our Bhopal bodyshop.</p>
+  <div class="cmp rv" id="cmp">
+    <img src="after.jpg" alt="Restored white Maruti Baleno" loading="lazy">
+    <img class="top" id="bef" src="before.jpg" alt="Damaged white Maruti Baleno" loading="lazy">
+    <span class="lb" style="left:12px">BEFORE</span>
+    <span class="lb" style="right:12px">AFTER</span>
+    <div class="hd" id="hd"></div>
+  </div>
+  <div class="tg">
+    <button id="tb" aria-pressed="false">Before</button>
+    <button id="ta" aria-pressed="true">After</button>
+  </div>
+  <div class="ins-t">Cashless Insurance Claims Supported</div>
+  <div class="ins">
+    <span>ACKO</span><span>ICICI Lombard</span><span>HDFC Ergo</span><span>Bajaj Allianz</span><span>Tata AIG</span><span>New India Assurance</span>
+  </div>
+</div></section>
+
+<section id="branches"><div class="wrap">
+  <span class="tag rv">How It Works &amp; Reviews</span>
+  <h2 class="rv">Four transparent steps. Zero surprises.</h2>
+  <p class="lead rv">Trusted by 200+ car owners across Gulmohar, Salaiya, Shahpura, and Kolar Road.</p>
+  <div class="steps rv">
+    <div class="step"><i>Step 01</i><h3>OBD Scan &amp; Lift Check</h3><p>Complete fault-code scan and physical inspection.</p></div>
+    <div class="step"><i>Step 02</i><h3>WhatsApp Estimate</h3><p>Itemized parts &amp; labour quote sent before work starts.</p></div>
+    <div class="step"><i>Step 03</i><h3>Repair With Photo Proof</h3><p>Genuine OEM spares fitted with live photo updates.</p></div>
+    <div class="step"><i>Step 04</i><h3>Quality Test &amp; Delivery</h3><p>Final road test, wash, and on-time handover.</p></div>
+  </div>
+  <div class="brands rv">
+    <span>BMW</span><span>Mercedes-Benz</span><span>Audi</span><span>Land Rover</span><span>Skoda</span><span>Volkswagen</span><span>Mahindra</span><span>Tata</span><span>Maruti Suzuki</span><span>Hyundai</span><span>Toyota</span><span>Honda</span>
+  </div>
+  <div class="revs rv">
+    <div class="rev">
+      <div class="s">★★★★★</div>
+      “Got my BMW X1 serviced and scanned here. Honest diagnosis, genuine parts, and saved almost 40% compared to dealership billing.”
+      <b>Rahul Sharma</b><small>Gulmohar Colony, Bhopal</small>
+    </div>
+    <div class="rev">
+      <div class="s">★★★★★</div>
+      “Installed Garware PPF on my black XUV700 at D Workshop. Edge wrapping and gloss finish are top-notch. Highly recommended.”
+      <b>Amit Verma</b><small>Kolar Road, Bhopal</small>
+    </div>
+    <div class="rev">
+      <div class="s">★★★★★</div>
+      “Smooth cashless insurance claim for my Baleno front accident repair. Paint matching looks completely factory-original.”
+      <b>Priya Nair</b><small>Shahpura, Bhopal</small>
+    </div>
+  </div>
+  <p style="margin-top:24px">
+    <a class="btn b-gold" href="https://www.google.com/maps/search/?api=1&query=D+Workshop+A+Multi+Brand+Car+Workshop+Bhopal" target="_blank" rel="noopener">View 4.8★ Rating &amp; Reviews on Google Maps ↗</a>
+  </p>
+</div></section>
+
+<section class="alt" id="book"><div class="wrap">
+  <span class="tag rv">Book Your Slot</span>
+  <h2 class="rv">Schedule your workshop visit on WhatsApp.</h2>
+  <p class="lead rv">Fill in your car details and preferred branch—your booking opens directly in WhatsApp.</p>
+  <form id="bf" class="rv">
+    <div><label for="n">Your Name</label><input id="n" required placeholder="Enter your name"></div>
+    <div><label for="p">Mobile Number</label><input id="p" type="tel" required placeholder="10-digit mobile number"></div>
+    <div><label for="c">Car Brand &amp; Model</label><input id="c" required placeholder="e.g. BMW X1, XUV700, Baleno"></div>
+    <div><label for="b">Preferred Branch</label><select id="b"><option>Salaiya / Gulmohar Branch</option><option>Shahpura / Kolar Road Branch</option></select></div>
+    <div><label for="s">Service Required</label><select id="s"></select></div>
+    <div><label for="d">Preferred Date</label><input id="d" type="date" required></div>
+    <div class="full"><button class="btn b-wa" type="submit" style="width:100%">Send Booking Request on WhatsApp ↗</button></div>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="fg">
+  <div>
+    <img src="logo.jpg" alt="D Workshop Logo">
+    <p>D Workshop – A Multi Brand Car Workshop, Bhopal. Open daily 10:00 AM – 8:00 PM.</p>
+  </div>
+  <div>
+    <h4>Salaiya / Gulmohar Branch</h4>
+    <p>Shop No. 124, Opp. HP Petrol Pump, Sardar Vallabhbhai Patel Nagar, Salaiya / Gulmohar, Bhopal, MP 462039</p>
+  </div>
+  <div>
+    <h4>Shahpura / Kolar Road Branch</h4>
+    <p>Shop No. D-10, Parshav Galaxy, Indus Empire, Shahpura / Kolar Road, Bhopal, MP 462039</p>
+    <p style="margin-top:10px"><a href="tel:+917974026507">+91 79740 26507</a> • <a href="tel:075535584065">0755-35584065</a></p>
+  </div>
+</div><div class="copy">© 2026 D Workshop – A Multi Brand Car Workshop, Bhopal. All rights reserved.</div></div></footer>
+
+<a class="fab" href="https://wa.me/917974026507" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>
+</a>
+
+<script>
+const $=s=>document.querySelector(s),WA='https://wa.me/917974026507?text=',enc=encodeURIComponent;
+$('#burger').onclick=()=>{$('#links').classList.toggle('open')};
+document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>$('#links').classList.remove('open'));
+
+// 8 Services with clean cropped PNG icons
+const sv8=[
+  ['part-service.png','Periodic Servicing','Engine oil, OEM filters, brakes & 40-point health check for every make.'],
+  ['part-diag.png','Advanced Car Diagnostics','Computerized OBD scanning & repair for BMW, Audi, Mercedes & Land Rover.'],
+  ['part-insurance.png','Cashless Insurance Repair','Hassle-free accidental claim handling with 6+ major insurers.'],
+  ['part-paint.png','Denting & Oven Painting','Precision panel alignment and baked paint with factory colour match.'],
+  ['part-ppf.png','Garware PPF & Ceramic','Authorized Garware Paint Protection Film & hydrophobic ceramic coating.'],
+  ['part-ac.png','Car AC Repair & Gas','Compressor diagnostics, leak testing, cooling coil & AC gas refill.'],
+  ['part-brake.png','Brake & Suspension','Brake pads, rotors, shockers & suspension bushes road-tested.'],
+  ['part-wash.png','Hydraulic Lift Wash & Alignment','Underbody lift pressure wash, wheel alignment & balancing.']
+];
+
+$('#g8').innerHTML=sv8.map(s=>`
+  <div class="card rv">
+    <div class="ico-box"><img src="${s[0]}" alt="${s[1]}" loading="lazy"></div>
+    <h3>${s[1]}</h3>
+    <p>${s[2]}</p>
+    <a href="${WA}${enc('Hello D Workshop, I want to enquire about: '+s[1])}" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+  </div>
+`).join('');
+$('#s').innerHTML=sv8.map(s=>`<option>${s[1]}</option>`).join('');
+
+// Service Estimator
+const segs=['Hatchback','Sedan','SUV / MUV','Luxury (BMW/Audi/Merc)'];
+const base={
+  'Periodic Service':[2499,3499,4499,9999],
+  'AC Service & Gas':[1799,2199,2699,5999],
+  'Full Detailing':[2999,3999,5499,11999],
+  'Garware PPF':[34999,44999,59999,89999]
+};
+const inc={
+  'Periodic Service':['Synthetic engine oil & oil filter change','Air & cabin filter inspection','Brake, suspension & fluid check','OBD scan & 40-point health report'],
+  'AC Service & Gas':['AC refrigerant gas top-up / refill','Cooling coil & vent sanitization','Cabin filter inspection','Compressor & pressure leak check'],
+  'Full Detailing':['Snow foam wash & clay decontamination','Machine compounding & gloss wax','Deep interior vacuum & leather care','Engine bay & tyre dressing'],
+  'Garware PPF':['Genuine Garware TPU film on painted panels','Multi-stage paint correction prep','Gloss, Self-Healing or Matte options','Official Garware manufacturer warranty']
+};
+let seg=0,sv='Periodic Service';
+function mk(id,arr,get,set){
+  const el=$(id);el.innerHTML='';
+  arr.forEach((v,i)=>{
+    const b=document.createElement('button');b.className='opt';b.textContent=v;b.setAttribute('aria-pressed',get(v,i));
+    b.onclick=()=>{set(v,i);mk('#seg',segs,(v,i)=>i==seg,(v,i)=>seg=i);mk('#svc',Object.keys(base),v=>v==sv,v=>sv=v);calc()};
+    el.appendChild(b);
+  });
+}
+function calc(){
+  const p=base[sv][seg];
+  $('#rt').textContent=sv+' · '+segs[seg];
+  $('#rp').textContent='From ₹'+p.toLocaleString('en-IN');
+  $('#rl').innerHTML=inc[sv].map(x=>'<li>'+x+'</li>').join('');
+  $('#rw').href=WA+enc('Hello D Workshop, I want to lock this estimate:\nCar: '+segs[seg]+'\nService: '+sv+'\nStarting Price: Rs '+p.toLocaleString('en-IN'));
+}
+mk('#seg',segs,(v,i)=>i==seg,(v,i)=>seg=i);
+mk('#svc',Object.keys(base),v=>v==sv,v=>sv=v);
+calc();
+
+// Before/After Slider
+const cmp=$('#cmp'),bef=$('#bef'),hd=$('#hd');let drag=false;
+function setP(x){const r=cmp.getBoundingClientRect();let p=Math.max(0,Math.min(100,(x-r.left)/r.width*100));bef.style.clipPath='inset(0 '+(100-p)+'% 0 0)';hd.style.left=p+'%'}
+cmp.addEventListener('pointerdown',e=>{drag=true;cmp.setPointerCapture(e.pointerId);setP(e.clientX)});
+cmp.addEventListener('pointermove',e=>{if(drag)setP(e.clientX)});
+['pointerup','pointercancel'].forEach(t=>cmp.addEventListener(t,()=>drag=false));
+function tog(b){const r=cmp.getBoundingClientRect();setP(b?r.left+r.width:r.left);$('#tb').setAttribute('aria-pressed',b);$('#ta').setAttribute('aria-pressed',!b)}
+$('#tb').onclick=()=>tog(true);$('#ta').onclick=()=>tog(false);
+
+// Booking
+$('#d').min=new Date().toISOString().split('T')[0];
+$('#bf').onsubmit=e=>{
+  e.preventDefault();const v=i=>$(i).value;
+  const t='Hello D Workshop, I want to book a service.\nName: '+v('#n')+'\nPhone: '+v('#p')+'\nCar: '+v('#c')+'\nBranch: '+v('#b')+'\nService: '+v('#s')+'\nPreferred Date: '+v('#d');
+  window.open(WA+enc(t),'_blank','noopener');
+};
+
+// Scroll Reveal
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
